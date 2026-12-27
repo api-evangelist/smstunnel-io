@@ -66,7 +66,7 @@
 
 SMSTunnel enables developers to send SMS messages directly from their web, desktop, or server applications using their own Android phone and SIM. By installing the SMSTunnel app on a personal device, users gain a private, end‑to‑end encrypted gateway that routes messages through their own number, avoiding shortcodes and third‑party services. The platform offers a free tier with limited daily texts and paid plans for higher volumes, includes optional encryption, and provides a dashboard for managing contacts, logs, and device settings. It supports integrations with popular automation tools and offers API documentation for programmatic access.
 
-**Areas:** SMS · Messaging · API · Encryption · Free-tier · Company
+**Areas:** SMS · Messaging · Encryption · Free Tier · Company
 
 ## SMSTunnel on APIs.io
 
@@ -92,16 +92,28 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [SMSTunnel Agentic Access](https://apis.io/agentic-access/smstunnel-io/smstunnel-io-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (18)
 
 The data models the API reads and writes.
 
+- [CompatSendRequest](https://apis.io/schemas/smstunnel-io/smstunnel-io-compat-send-request/)
+- [CompatSendResult](https://apis.io/schemas/smstunnel-io/smstunnel-io-compat-send-result/)
+- [LogtoRequest](https://apis.io/schemas/smstunnel-io/smstunnel-io-logto-request/)
+- [ModemRequest](https://apis.io/schemas/smstunnel-io/smstunnel-io-modem-request/)
+- [PhoneEncryptionStatus](https://apis.io/schemas/smstunnel-io/smstunnel-io-phone-encryption-status/)
+- [PhoneList](https://apis.io/schemas/smstunnel-io/smstunnel-io-phone-list/)
 - [PhoneNumberLookup](https://apis.io/schemas/smstunnel-io/smstunnel-io-phone-number-lookup/)
+- [PhonePublicKey](https://apis.io/schemas/smstunnel-io/smstunnel-io-phone-public-key/)
+- [ReceivedForwarding](https://apis.io/schemas/smstunnel-io/smstunnel-io-received-forwarding/)
+- [ReceivedTextList](https://apis.io/schemas/smstunnel-io/smstunnel-io-received-text-list/)
+- [ScheduledTextAnswer](https://apis.io/schemas/smstunnel-io/smstunnel-io-scheduled-text-answer/)
+- [ScheduledTextList](https://apis.io/schemas/smstunnel-io/smstunnel-io-scheduled-text-list/)
 - [SendTextRequest](https://apis.io/schemas/smstunnel-io/smstunnel-io-send-text-request/)
 - [TwilioMessage](https://apis.io/schemas/smstunnel-io/smstunnel-io-twilio-message/)
 - [Usage](https://apis.io/schemas/smstunnel-io/smstunnel-io-usage/)
 - [Verification](https://apis.io/schemas/smstunnel-io/smstunnel-io-verification/)
 - [VerifyService](https://apis.io/schemas/smstunnel-io/smstunnel-io-verify-service/)
+- [ZitadelRequest](https://apis.io/schemas/smstunnel-io/smstunnel-io-zitadel-request/)
 
 #### JSON-LD (1)
 
@@ -141,32 +153,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.2** — developing · rubric 0.28.0 · scored 2026-11-22
+**Kin Score 45.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 63.1 |
-| Contract governance | 79.1 |
+| Discoverability | 73.2 |
+| Contract quality | 67.4 |
+| Contract governance | 22.0 |
 | Operational transparency | 7.1 |
-| Developer ergonomics | 46.9 |
-| Access clarity | 48.5 |
+| Developer ergonomics | 42.3 |
+| Access clarity | 51.1 |
 
-**Agent readiness 55.4** — agent-native
+**Agent readiness 45.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | verified |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | unknown |
-| Agent Skills | unknown |
+| Event Surface Described | documented (partial credit) |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -178,6 +190,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 15.8** — Telecommunications
 
